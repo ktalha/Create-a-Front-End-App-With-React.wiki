@@ -1,7 +1,5 @@
 Welcome to the Create-a-Front-End-App-With-React wiki!
 
-Welcome to the Create-a-Front-End-App-With-React wiki!
-
 # 1. Introduction to JavaScript and Building Apps
 
 ## 1.1. JavaScript Introduction & React Overview: 
